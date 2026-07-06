@@ -26,7 +26,7 @@
     "@temporalio/worker": "^1.6.0",
     "@temporalio/workflow": "^1.6.0",
     "ejson": "^2.2.2",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@tsconfig/node16": "^1.0.0",

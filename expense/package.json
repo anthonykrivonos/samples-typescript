@@ -27,9 +27,9 @@
     "@temporalio/client": "^1.6.0",
     "@temporalio/worker": "^1.6.0",
     "@temporalio/workflow": "^1.6.0",
-    "axios": "^0.26.0",
+    "axios": "^1.16.0",
     "express": "~4.17.1",
-    "uuid": "8.3.2"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@tsconfig/node16": "^1.0.0",
